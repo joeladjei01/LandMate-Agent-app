@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Q8XqVxJAmX5p6ipYnSsCT"
+uri = "file://README.md"
+type = "text"
+title = "LandMate — Local Setup Guide"
